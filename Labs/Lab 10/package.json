@@ -1,0 +1,19 @@
+{
+  "name": "week-12-lab-10-anonymous-checkin-draft",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/questions.js && node --check src/app.js && node --check src/server.js && node --check test/helpers.js && node --check test/contract.test.js && node --check test/change.test.js && node --check test/student.test.js",
+    "test:contract": "node --test test/contract.test.js",
+    "test:change": "node --test test/change.test.js",
+    "test:student": "node --test test/student.test.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-session": "^1.19.0"
+  }
+}
